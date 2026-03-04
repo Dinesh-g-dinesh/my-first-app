@@ -37,6 +37,7 @@ public class AddController {
         return result;
     }
 
+    //postConstruct method to log the application context
     @PostConstruct
     public void init() {
         log.info("MathController.init() appliationContext:{}", applicationContext);
